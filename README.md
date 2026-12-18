@@ -1,25 +1,27 @@
-# Hi there! I'm Sandi Tri Ramadhan 
+<!-- HEADER WAVE SVG -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f2027&height=200&section=header&text=Sandi%20Tri%20Ramadhan&fontSize=44&fontColor=a6e3a1&animation=fadeIn&fontAlignY=38&desc=TKJ%20Student%20%7C%20System%20Tweaker%20%7C%20Magisk%20Module%20Developer&descAlignY=62&descSize=17" width="100%"/>
+
+<!-- TYPING SVG (CENTERED) -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A6E3A1&center=true&vCenter=true&width=520&lines=Building+Magisk+Modules+%26+Android+Tweaks;Network+Engineering;Minimalism+%26+Low-Latency+Enthusiast" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sanndyrmdhn&label=Profile%20Views&color=a6e3a1&style=flat-square&labelColor=0f172a" alt="Profile Views" />
+</p>
+
+---
 
 ### 👨‍💻 About Me
-- 🏫 Student at **SMKN 3 MALANG**
-- 🎓 Majoring In **Computer and Network Technology**
-- 🔧 Currently making **Module Magisk**
-- 💡 Passionate about **Linux Development**
-
-### ⚙️ Tech Stack
-<p align="left"> 
-    <a href="https://developer.android.com/" target="_blank"> <img width="48" height="48" src="https://img.icons8.com/fluency/48/android-os.png" alt="android-os"/> </a>
-    <a href="https://www.gnu.org/software/bash" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bash.png"/> </a>
-</p>
-
-### 🔧 Tools
-<p align="left"> 
-    <a href="https://code.visualstudio.com" target="_blank"> <img height="48" src="https://img.icons8.com/?size=50&id=0OQR1FYCuA9f&format=png&color=000000"> </a>
-</p>
-
-### More from me
-<p align="left">
-  <a href = "https://discordapp.com/users/567858176352059402"><img title="@sanndyrmdhn_" src="https://img.icons8.com/fluent/48/000000/discord.png"/></a>
-<a href = "https://t.me/sanndyrmdhn"><img title="@sanndyrmdhn" src="https://img.icons8.com/fluent/48/000000/telegram-app.png"/></a>
-<a href = "https://www.instagram.com/sanndyrmdhn_/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-</p>
+```yaml
+name: Sandi Tri Ramadhan
+school: SMKN 3 MALANG
+major: Computer and Network Technology (TKJ)
+current_focus:
+  - Building Magisk Modules & Android System Tweaks
+  - Network Engineering
+  - Minimalist & Low-Latency OS Optimization
+daily_drivers:
+  - Windows 10 IoT LTSC (Stripped & Optimized)
+  - Debian 13 (Home Server)
+  - Android 12 MIUI 13 (Modifed Root)
